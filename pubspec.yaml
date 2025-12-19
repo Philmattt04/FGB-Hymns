@@ -1,0 +1,46 @@
+name: fgb_music_app
+description: Fanmi Gwoup Bousòl Music App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  
+  # AWS packages
+  amplify_flutter: ^2.8.0          # ✅ CORRECT - at same level as flutter:
+  amplify_auth_cognito: ^2.8.0
+  amplify_storage_s3: ^2.8.0
+  amplify_datastore: ^2.8.0
+  amplify_api: ^2.8.0
+  
+  # For audio playback
+  # audioplayers: ^6.5.1
+  just_audio: ^0.10.5
+  provider: ^6.0.5
+
+  
+  # For HTTP calls
+  http: ^1.6.0
+  
+  # Existing dependencies
+  cupertino_icons: ^1.0.2
+  device_preview: ^1.1.0
+  device_frame: ^1.4.0
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+
+# Flutter-specific configuration goes here (not dependencies!)
+flutter:
+  uses-material-design: true
+  # assets:
+  #   - assets/icons/
