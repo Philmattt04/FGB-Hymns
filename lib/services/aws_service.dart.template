@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 class AwsService {
   // ✅ Replace with your actual API Gateway URL
-  final String apiBaseUrl = 'https://8hb80cgc5k.execute-api.us-east-1.amazonaws.com/dev';
+  final String apiBaseUrl = 'https://YOUR_API_ID.execute-api.REGION.amazonaws.com/dev';
   
   Future<List<Map<String, dynamic>>> fetchAllHymns() async {
     try {
