@@ -1,0 +1,22 @@
+name: audio_player
+description: A simple audio player
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.10.5
+  http: ^1.1.0
+  path_provider: ^2.1.1
+  aws_dynamodb_api: ^2.0.0
+  aws_common: ^0.7.12
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/songs/H004.mp3  # Make sure this line exists
